@@ -1,0 +1,4 @@
+ip address  = 192.168.1.117
+monitorPots = 900
+faders      = 1000
+UniqueID    = 288
