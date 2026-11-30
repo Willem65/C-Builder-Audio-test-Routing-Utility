@@ -17,7 +17,7 @@ Zet het juiste IP-adres in `settings.txt`, start `VuMeter.exe` en klik op **Star
 
 ## Zelf bouwen
 
-Hiervoor heb je C++Builder 11 (RAD Studio 22.0) nodig. Voer `build.bat` uit; dat bouwt via msbuild een losstaande Release-exe naar `Win32\Release\VuMeter.exe`, zonder runtime packages en zonder dynamische RTL.
+Hiervoor heb je C++Builder 11 (RAD Studio 22.0) nodig. Voer `build.bat` uit; dat bouwt via msbuild een losstaande Release-exe naar `Win32\Release\VuMeter.exe`, zonder runtime packages en zonder dynamische RTL. Na het bouwen zet `build.bat` met `embed-manifest.ps1` het Windows-manifest (`app.manifest`) in de exe. De opdrachtregel-build van C++Builder slaat dat over, en zonder manifest tekent Windows de oude, blokkerige stijl (gesegmenteerde meterbalkjes in plaats van doorlopende).
 
 ## Wijziging (november 2026)
 
